@@ -12,23 +12,26 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Last updated: November 25, 2026</p>
+<p>Last updated: December 26, 2026</p>
 <p>bebePop Uploader ("the app") is a personal tool used only by the owner of the bebePop YouTube channel. It is not offered to the public.</p>
 
 <h2>What the app accesses</h2>
 <p>With the channel owner's permission, the app uses these Google OAuth scopes:</p>
 <ul>
-  <li><code>youtube.upload</code> – to upload the owner's videos to their own channel as private videos;</li>
+  <li><code>youtube.upload</code> – to upload the owner's videos to their own channel as private videos, usually with a scheduled publish time;</li>
   <li><code>youtube.readonly</code> – to read the owner's own channel and video information;</li>
-  <li><code>yt-analytics.readonly</code> – to read the owner's own channel statistics.</li>
+  <li><code>yt-analytics.readonly</code> – to read the owner's own channel statistics;</li>
+  <li><code>youtube.force-ssl</code> – to manage the owner's own videos and playlists: update video details, publish times and visibility, create playlists and add videos to them.</li>
 </ul>
 
 <h2>How data is used and stored</h2>
 <ul>
-  <li>Data is used only to upload the owner's videos and to review the channel's performance.</li>
-  <li>The sign-in token and any statistics are stored only on the owner's own computer.</li>
-  <li>No data is sold, shared with, or sent to any third party, and it is not used for advertising.</li>
-  <li>The app does not collect any information about viewers or other YouTube users.</li>
+  <li>Data is used only to upload and manage the owner's videos and playlists and to review the channel's performance.</li>
+  <li>The sign-in token is stored only on the owner's own computer and is sent only to Google. Channel statistics are saved on the owner's computer.</li>
+  <li>The owner uses two services to run the tool: Claude (Anthropic), an AI assistant that processes channel statistics and video information to prepare reports and plans, and Telegram, which delivers reports and notices to the owner.</li>
+  <li>Data is not sold, is not shared with anyone else, and is not used for advertising.</li>
+  <li>The app does not collect information that identifies individual viewers. For the owner's channel it reads only the combined statistics YouTube provides.</li>
+  <li>To plan new videos, the owner also looks up public information about popular YouTube videos (such as titles, view counts and subscriber counts) with a separate API key, without signing in.</li>
 </ul>
 
 <h2>Google API Services</h2>
